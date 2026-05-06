@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: #000;
+            color: #fff;
+        }
+
+        header {
+            background: #000;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 1px solid #222;
+        }
+
+        header h1 {
+            font-size: 32px;
+            color: gold;
+        }
+
+        .services {
+            padding: 60px 10%;
+            text-align: center;
+        }
+
+        .services h2 {
+            font-size: 36px;
+            margin-bottom: 40px;
+            color: gold;
+        }
+
+        .service-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: #111;
+            padding: 30px;
+            border-radius: 15px;
+            border: 1px solid #222;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            border: 1px solid gold;
+        }
+
+        .card h3 {
+            margin-bottom: 15px;
+            color: gold;
+        }
+
+        .card p {
+            color: #ccc;
+            font-size: 14px;
+        }
+
+        .icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 40px;
+            padding: 12px 25px;
+            background: gold;
+            color: #000;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: 0.3s;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: #fff;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Our Services</h1>
+</header>
+
+<section class="services">
+    <h2>What We Offer</h2>
+
+     <div class="service-cards">
+
+        <div class="card">
+            <h3>Business Licensing</h3>
+            <p>Complete company license setup and renewal solutions.</p>
+        </div>
+
+        <div class="card">
+            <h3>VAT & Tax</h3>
+            <p>VAT registration, filing and compliance services.</p>
+        </div>
+
+        <div class="card">
+            <h3>Marketing</h3>
+            <p>Digital marketing to grow your online presence.</p>
+        </div>
+
+        <div class="card">
+            <h3>Business Setup</h3>
+            <p>Company formation and PRO assistance services.</p>
+        </div>
+
+        <div class="card">
+            <h3>Documentation</h3>
+            <p>Translation and attestation with full accuracy.</p>
+        </div>
+
+
+</div>
+
+    </div>
+
+    <a href="index.html" class="btn">⬅ Back to Home</a>
+
+</section>
+
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+        background: radial-gradient(circle at top, #111 0%, #000 60%);
+        color: #fff;
+        text-align: center;
+        padding: 60px 20px;
+    }
+
+    h1 {
+        color: gold;
+        font-size: 42px;
+        margin-bottom: 10px;
+        letter-spacing: 1px;
+    }
+
+    p.subtitle {
+        color: #aaa;
+        margin-bottom: 40px;
+    }
+
+    .container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .box {
+        background: linear-gradient(145deg, #111, #0a0a0a);
+        padding: 25px;
+        width: 260px;
+        border-radius: 15px;
+        border: 1px solid #222;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+        transition: 0.3s;
+    }
+
+    .box:hover {
+        transform: translateY(-8px);
+        border: 1px solid gold;
+    }
+
+    .box h3 {
+        color: gold;
+        margin-bottom: 10px;
+    }
+
+    .box p {
+        color: #ccc;
+    }
+
+    .wa-container {
+        margin-top: 40px;
+    }
+
+    .wa {
+        display: inline-block;
+        margin: 10px;
+        padding: 14px 25px;
+        background: #25D366;
+        color: #fff;
+        text-decoration: none;
+        border-radius: 10px;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    .wa:hover {
+        background: #1ebe5d;
+    }
+
+    .btn {
+        display: inline-block;
+        margin-top: 40px;
+        padding: 12px 22px;
+        background: gold;
+        color: #000;
+        text-decoration: none;
+        border-radius: 10px;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        background: #fff;
+    }
+</style>
+
+</head>
+
+<body>
+
+<h1>Contact Us</h1>
+<p class="subtitle">We are always here to help you</p>
+
+<div class="container">
+
+    <div class="box">
+        <h3>Phone 1</h3>
+        <p>+92 344 5393770</p>
+    </div>
+
+    <div class="box">
+        <h3>Phone 2</h3>
+        <p>+92 319 0947096</p>
+    </div>
+
+</div>
+
+<div class="wa-container">
+
+    <a class="wa" href="https://wa.me/923445393770" target="_blank">
+        💬 WhatsApp 1
+    </a>
+
+    <a class="wa" href="https://wa.me/923190947096" target="_blank">
+        💬 WhatsApp 2
+    </a>
+
+</div>
+
+<a class="btn" href="index.html">⬅ Back to Home</a>
+
+</body>
+</html>

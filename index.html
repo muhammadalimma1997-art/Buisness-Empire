@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Business Empire</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: radial-gradient(circle at top, #1a1a1a, #000);
+            color: white;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 60px;
+            background: rgba(0,0,0,0.85);
+            position: sticky;
+            top: 0;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 0 20px rgba(255,215,0,0.08);
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo-box {
+            background: linear-gradient(135deg, gold, orange);
+            color: black;
+            padding: 8px 12px;
+            border-radius: 8px;
+            font-weight: bold;
+            box-shadow: 0 0 15px gold;
+        }
+
+        .logo-name {
+            font-size: 22px;
+            font-weight: 600;
+        }
+
+        .logo-name span {
+            color: gold;
+        }
+
+        .menu a {
+            color: white;
+            margin-left: 25px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .menu a:hover {
+            color: gold;
+        }
+
+        /* HERO */
+        .hero {
+            display: flex;
+            justify-content: space-between;
+            padding: 90px 60px;
+            flex-wrap: wrap;
+        }
+
+        .hero-left {
+            width: 55%;
+        }
+
+        .hero-left h1 {
+            font-size: 44px;
+            margin-bottom: 15px;
+        }
+
+        .hero-left h1 span {
+            color: gold;
+        }
+
+        .typing {
+            color: gold;
+            font-size: 20px;
+            font-weight: 500;
+            text-shadow: 0 0 10px rgba(255,215,0,0.4);
+        }
+
+        .hero-left p {
+            color: #ccc;
+            line-height: 1.8;
+            margin-top: 20px;
+            font-size: 14px;
+        }
+
+        /* FORM */
+        .form-box {
+            width: 42%;
+            background: white;
+            color: black;
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 0 35px rgba(255,215,0,0.25);
+        }
+
+        .form-box h2 {
+            margin-bottom: 20px;
+        }
+
+        .form-box input,
+        .form-box textarea {
+            width: 100%;
+            margin-bottom: 15px;
+            padding: 14px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            outline: none;
+        }
+
+        .form-box input:focus,
+        .form-box textarea:focus {
+            border-color: gold;
+            box-shadow: 0 0 10px rgba(255,215,0,0.3);
+        }
+
+        .form-box button {
+            width: 100%;
+            padding: 14px;
+            background: linear-gradient(135deg, gold, #ffb700);
+            border: none;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 8px;
+        }
+
+        /* BUTTON */
+        .center-btn {
+            text-align: center;
+            margin-top: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 30px;
+            background: linear-gradient(135deg, gold, #ffb700);
+            color: black;
+            border-radius: 30px;
+            font-weight: 600;
+            box-shadow: 0 0 15px rgba(255,215,0,0.3);
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+        }
+
+        /* SERVICES */
+        .services {
+            padding: 70px 60px;
+            text-align: center;
+        }
+
+        .services h2 {
+            font-size: 32px;
+            margin-bottom: 30px;
+        }
+
+        .service-cards {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 22px;
+            justify-content: center;
+        }
+
+        .card {
+            background: linear-gradient(145deg, #111, #0d0d0d);
+            border: 1px solid rgba(255,215,0,0.1);
+            padding: 25px;
+            width: 280px;
+            border-radius: 14px;
+            transition: 0.4s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 0 25px rgba(255,215,0,0.25);
+            border: 1px solid gold;
+        }
+
+        .card h3 {
+            color: gold;
+        }
+
+        .card p {
+            color: #ccc;
+            font-size: 13px;
+            line-height: 1.7;
+        }
+
+        /* FOOTER */
+        .footer {
+            text-align: center;
+            padding: 30px;
+            background: black;
+            color: #aaa;
+            font-size: 13px;
+        }
+
+        /* RESPONSIVE */
+        @media(max-width: 768px) {
+
+            .hero-left,
+            .form-box {
+                width: 100%;
+            }
+
+            .navbar {
+                padding: 15px 20px;
+            }
+
+            .hero {
+                padding: 50px 20px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+
+    <div class="logo">
+        <div class="logo-box">BE</div>
+        <div class="logo-name">Business <span>Empire</span></div>
+    </div>
+
+    <div class="menu">
+        <a href="#">Home</a>
+        <a href="services.html" target="_blank">Services</a>
+        <a href="contact.html" target="_blank">Contact</a>
+    </div>
+
+</div>
+
+<!-- HERO -->
+<div class="hero">
+
+    <div class="hero-left">
+        <h1>
+            Build Your <span>Business Empire</span><br>
+            <span class="typing"></span>
+        </h1>
+
+        <p>
+            We provide complete business solutions including company formation, licensing, VAT registration, corporate banking assistance, and PRO services.  
+            Our expert team ensures smooth, fast, and reliable processing so you can focus on growing your business.  
+            From startups to established companies, we deliver tailored solutions that help you scale with confidence and compliance.  
+        </p>
+
+    </div>
+
+    <div class="form-box">
+        <h2>Get In Touch</h2>
+
+        <input type="text" placeholder="Full Name">
+        <input type="text" placeholder="Phone Number">
+        <input type="email" placeholder="Email Address">
+        <textarea placeholder="Your Message"></textarea>
+
+        <button onclick="sendToWhatsApp()">Submit</button>
+    </div>
+
+</div>
+
+<!-- BUTTON -->
+<div class="center-btn">
+    <a href="https://wa.me/923190947096" class="btn">Chat on WhatsApp</a>
+</div>
+
+<!-- SERVICES -->
+<div class="services">
+
+    <h2>Our Premium Services</h2>
+
+    <div class="service-cards">
+
+        <div class="card">
+            <h3>Business Licensing</h3>
+            <p>Complete company license setup and renewal solutions.</p>
+        </div>
+
+        <div class="card">
+            <h3>VAT & Tax</h3>
+            <p>VAT registration, filing and compliance services.</p>
+        </div>
+
+        <div class="card">
+            <h3>Marketing</h3>
+            <p>Digital marketing to grow your online presence.</p>
+        </div>
+
+        <div class="card">
+            <h3>Business Setup</h3>
+            <p>Company formation and PRO assistance services.</p>
+        </div>
+
+        <div class="card">
+            <h3>Documentation</h3>
+            <p>Translation and attestation with full accuracy.</p>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+    © 2026 Business Empire | All Rights Reserved
+</div>
+
+<!-- SCRIPT -->
+<script>
+function sendToWhatsApp() {
+    var name = document.querySelector('input[placeholder="Full Name"]').value;
+    var phone = document.querySelector('input[placeholder="Phone Number"]').value;
+    var email = document.querySelector('input[placeholder="Email Address"]').value;
+    var message = document.querySelector('textarea').value;
+
+    var url = "https://wa.me/923190947096?text="
+        + "Name: " + name + "%0a"
+        + "Phone: " + phone + "%0a"
+        + "Email: " + email + "%0a"
+        + "Message: " + message;
+
+    window.open(url, '_blank');
+}
+
+/* typing animation */
+const texts = [
+    "Start Your Company Today",
+    "Grow With Experts",
+    "Complete Business Solutions",
+    "Your Success, Our Mission"
+];
+
+let count = 0;
+let index = 0;
+
+function type() {
+    let current = texts[count];
+    let letter = current.slice(0, ++index);
+
+    document.querySelector(".typing").textContent = letter;
+
+    if (letter.length === current.length) {
+        setTimeout(() => {
+            index = 0;
+            count = (count + 1) % texts.length;
+            setTimeout(type, 400);
+        }, 1500);
+    } else {
+        setTimeout(type, 80);
+    }
+}
+
+type();
+</script>
+
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</body>
+</html>
